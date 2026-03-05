@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home</title>
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+
+  body { background:#f9f9f9; color:#333; transition: background 0.3s, color 0.3s; }
+
+  header { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:#222; color:#fff; position:sticky; top:0; z-index:100; }
+  header h2 { font-size:1.5rem; }
+  nav ul { list-style:none; display:flex; gap:0; }
+  nav li { display:inline; }
+  nav a, nav button { color:#fff; text-decoration:none; padding:0.5rem 0.8rem; border:none; background:none; cursor:pointer; font-size:1rem; transition:0.2s; }
+  nav a:hover { background:rgba(255,255,255,0.1); border-radius:5px; }
+
+  .hero { text-align:center; padding:6rem 1rem; background: linear-gradient(135deg, #6a11cb, #2575fc); color:#fff; border-radius:0 0 50% 50% / 0 0 10% 10%; box-shadow:0 10px 30px rgba(0,0,0,0.1); }
+  .hero h1 { font-size:3rem; margin-bottom:1rem; }
+  .hero p { font-size:1.3rem; max-width:700px; margin:0 auto; }
+
+  .section { padding:4rem 1rem; text-align:center; max-width:1000px; margin:0 auto; }
+  .section h2 { font-size:2rem; margin-bottom:2rem; color:#2575fc; }
+
+  .cards { display:flex; flex-wrap:wrap; justify-content:center; gap:1.5rem; }
+  .card { 
+    display:flex; align-items:center; justify-content:center; 
+    width:220px; height:140px; 
+    background:#fff; color:#333; 
+    border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1); 
+    text-decoration:none; font-weight:bold; font-size:1.2rem; 
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  }
+  .card:hover { transform:translateY(-7px); box-shadow:0 12px 25px rgba(0,0,0,0.2); }
+
+  footer { padding:2rem 1rem; text-align:center; font-size:0.9rem; color:#666; }
+</style>
+</head>
+<body>
+
+<header>
+  <h2>MY FINAL PORJECT WEBSITE.</h2>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" data-aos="fade-down">
+  <h1>SHREK RES</h1>
+  <p>sana po magustohan niyo, not kagandahan but i'd my best just to make this website.</p>
+</section>
+
+<section class="section" data-aos="fade-up">
+  <h2>Quick or Faster?😂</h2>
+  <div class="cards">
+    <a href="about.html" class="card">About</a>
+    <a href="services.html" class="card">Services</a>
+    <a href="gallery.html" class="card">Gallery</a>
+  </div>
+</section>
+
+<footer>
+  &copy; nag mahal, na-saktan, nag-sal-, i mean nag move on!.
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
